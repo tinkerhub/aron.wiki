@@ -1,5 +1,3 @@
-# Style Guide
-
 This document will provide information, such as the fonts used and any other styling rules regarding the styling of various components and pages of this portal based on the Figma desgin located here.
 
 ## Events Page
