@@ -31,7 +31,7 @@ Make sure you have the following installed:
    npm run build
    ```
 
-5. Lint files (with basic Prettier + ESLint config, according to Vue CLI `vue-router` starter app.
+5. Lint files (with basic Prettier + ESLint config, according to Vue CLI `vue-router` starter app).
 
    ```
    npm run lint
