@@ -1,5 +1,3 @@
-# Setup
-
 You can run a local instance of the TinkerHub Portal Vue app.
 
 Make sure you have the following installed:
